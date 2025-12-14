@@ -1,0 +1,28 @@
+[project]
+name = "tsa"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "arch>=8.0.0",
+    "cesium>=0.12.4",
+    "evds>=0.3.2",
+    "hmmlearn>=0.3.3",
+    "holidays>=0.83",
+    "ipywidgets>=8.1.7",
+    "jupyterlab>=4.4.10",
+    "lazypredict>=0.2.16",
+    "matplotlib>=3.10.7",
+    "notebook>=7.4.7",
+    "openpyxl>=3.1.5",
+    "pmdarima>=2.0.4",
+    "pymannkendall>=1.4.3",
+    "pyod>=2.0.5",
+    "pythresh>=1.0.1",
+    "ruptures>=1.1.10",
+    "salesforce-merlion>=2.0.2",
+    "seaborn>=0.13.2",
+    "tensorflow-cpu>=2.20.0",
+    "yfinance>=0.2.66",
+]

@@ -1,0 +1,39 @@
+Electric_Production
+	https://www.kaggle.com/datasets/shenba/time-series-datasets?resource=download
+-------------
+TourismRevenues
+	https://evds2.tcmb.gov.tr/index.php?/evds/serieMarket/collapse_36/5089/DataGroup/turkish/bie_sgegi/
+	  Seyahat Gelirleri ve Giderleri (Milyon ABD Doları)(Aylık) 
+	    A) Toplam Seyahat Geliri  
+	      Çeyreklik										
+-------------
+ExchangesDaily
+	https://evds2.tcmb.gov.tr/index.php?/evds/serieMarket
+	  KURLAR (TCMB) - Döviz Kurları
+	    (USD) ABD Doları (Döviz Satış)
+	      Günlük - 01-01-2020 - 30-06-2025
+-------------
+nyc_taxi
+	https://github.com/numenta/NAB/blob/master/data/realKnownCause/nyc_taxi.csv
+-------------
+GoldOunceMonthly
+	https://evds2.tcmb.gov.tr/index.php?/evds/serieMarket
+	  ALTIN İSTATİSTİKLERİ - Altın Fiyatları (Ortalama) - Serbest Piyasa (TL)
+	    1 Ons Altın Londra Satış Fiyatı (ABD Doları/Ons)
+	      Aylık - 05-2015 - 05-2025			
+-------------
+NaturalGasImports
+	https://www.epdk.gov.tr/Detay/DownloadDocument?id=02NK7/5x1a0=
+	  Table 2.5
+	
+	https://www.epdk.gov.tr/Detay/Icerik/3-0-94/dogal-gazyillik-sektor-raporu
+	  2023 - 2023 Yılı Doğal Gaz Piyasası Sektör Raporu  
+	    Table 2.5
+-------------
+livestock
+	https://raw.githubusercontent.com/selva86/datasets/master/livestock.csv
+-------------
+AirPassengers
+	https://www.kaggle.com/datasets/rakannimer/air-passengers
+-------------
+

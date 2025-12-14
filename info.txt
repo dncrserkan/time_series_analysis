@@ -1,0 +1,5 @@
+To use the X-13ARIMA-SEATS function, install the Census X-13ARIMA-SEATS program by running:
+    `sudo apt install x13as`
+
+Alternatively, it can be downloaded directly from Census Bureau website:
+    https://www.census.gov/data/software/x13as.html
